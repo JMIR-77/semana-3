@@ -1,0 +1,13 @@
+Mantener un registro de cambios en proyectos de software mediante herramientas
+como Git es fundamental por varias razones. En primer lugar, permite llevar un
+historial detallado de todas las modificaciones realizadas, lo que facilita
+identificar cuándo y por qué ocurrió un error. Esto es especialmente útil en
+equipos de trabajo donde varias personas modifican el mismo código.
+
+Además, Git permite regresar a versiones anteriores del proyecto cuando algo
+sale mal, evitando la pérdida de trabajo valioso. También facilita la
+colaboración, ya que cada persona puede trabajar en su propia rama y luego
+integrar los cambios de forma ordenada. En proyectos comunitarios o
+participativos, esto es aún más importante porque garantiza transparencia
+y trazabilidad en las decisiones técnicas. En resumen, Git no solo organiza
+el trabajo, sino que protege la integridad y continuidad de cualquier proyecto.
